@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock + Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⏰ Digital Clock</h1>
+    <div id="clock">--:--:--</div>
+
+    <div class="controls">
+      <button id="startStopBtn">Stop</button>
+      <button id="toggleFormatBtn">Switch to 12h</button>
+    </div>
+
+    <h2>⏳ Timer</h2>
+    <div class="timer">
+      <input type="number" id="minutes" placeholder="Min" min="0">
+      <input type="number" id="seconds" placeholder="Sec" min="0" max="59">
+      <div id="timerDisplay">00:00</div>
+      <div class="controls">
+        <button id="startTimerBtn">Start</button>
+        <button id="resetTimerBtn">Reset</button>
+      </div>
+    </div>
+    <audio id="beepSound">
+      <source src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg" type="audio/ogg">
+    </audio>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
